@@ -4,9 +4,10 @@
    Designed at 1920×1080, responsive down to 390px
    ========================================================================== */
 
-@font-face{font-family:'Pretendard';src:url('fonts/pretendard-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Pretendard';src:url('fonts/pretendard-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Pretendard';src:url('fonts/pretendard-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+/* Pretendard Variable 1.309 (SIL OFL 1.1) — 공식 원본 woff2, 전 구간 45~920 가변 굵기
+   이전에는 페이지 본문 글자만 추려 서브셋한 400·600·800 파일을 썼는데,
+   700 굵기가 800(ExtraBold)으로 대체되고 서브셋에서 빠진 글자가 폴백으로 떨어져 특정 크기에서 깨져 보였다. */
+@font-face{font-family:'Pretendard Variable';src:url('fonts/PretendardVariable.woff2') format('woff2-variations');font-weight:45 920;font-style:normal;font-display:swap}
 
 :root{
   --bg:#161210;
@@ -31,15 +32,15 @@
   --r:24px;
   --head-h:76px;
   --ease:cubic-bezier(.16,.84,.24,1);
-  --font:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif;
+  --font:'Pretendard Variable','Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 body{
   margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
   font-weight:400;line-height:1.6;letter-spacing:-.01em;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  font-synthesis:none;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;
   word-break:keep-all;overflow-wrap:break-word;
 }
 img{max-width:100%;display:block}
