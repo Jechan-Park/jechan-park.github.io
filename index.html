@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박제찬 · 서비스기획 포트폴리오</title>
+<meta name="description" content="공공·모빌리티 서비스기획 7년 5개월. 알뜰교통카드 → K-패스 → 모두의카드, 비점오염저감시설 관리시스템, 청주시 대중교통분석시스템, 춘천시청 대표홈페이지 개편.">
+<meta name="theme-color" content="#161210">
+<meta property="og:title" content="박제찬 · 서비스기획 포트폴리오">
+<meta property="og:description" content="복잡한 제도와 방대한 행정 데이터를, 시민과 실무자가 바로 쓸 수 있는 화면으로 정리해 왔습니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161210'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D4A56A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- scroll-linked background objects -->
+<div class="bg-deco" id="bgDeco" aria-hidden="true">
+  <span class="d orb orb-1" style="--mult:-.10;--scl:.00003"></span>
+  <span class="d orb orb-2" style="--mult:-.19;--rot:.006"></span>
+  <span class="d orb orb-3" style="--mult:-.06;--scl:.00004"></span>
+  <span class="d mesh" style="--mult:.05"></span>
+  <span class="d ring ring-1" style="--mult:.17;--rot:.018"></span>
+  <span class="d ring ring-2" style="--mult:-.26;--rot:-.012"></span>
+  <span class="d beam beam-1" style="--mult:-.34"></span>
+  <span class="d beam beam-2" style="--mult:.24"></span>
+  <span class="d spark spark-1" style="--mult:.42"></span>
+  <span class="d spark spark-2" style="--mult:-.52"></span>
+  <span class="d spark spark-3" style="--mult:.31"></span>
+  <span class="d spark spark-4" style="--mult:-.22"></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="head" id="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-txt"><b>박제찬</b><i>Service Planning · 2026</i></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="섹션 이동">
+      <a href="#about" data-nav="about"><span>일하는 방식</span></a>
+      <a href="#work" data-nav="work"><span>프로젝트</span></a>
+      <a href="#sim" data-nav="sim"><span>환급 계산</span></a>
+      <a href="#career" data-nav="career"><span>경력</span></a>
+      <a href="#contact" data-nav="contact"><span>연락</span></a>
+    </nav>
+
+    <a class="head-pdf" href="assets/pdf/portfolio.pdf" download="박제찬_서비스기획_포트폴리오.pdf">
+      PDF <span aria-hidden="true">↓</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="모바일 섹션 이동">
+    <a href="#about">일하는 방식 <i>01</i></a>
+    <a href="#work">프로젝트 <i>02</i></a>
+    <a href="#sim">환급 계산 <i>03</i></a>
+    <a href="#career">경력 <i>04</i></a>
+    <a href="#contact">연락 <i>05</i></a>
+    <a class="drawer-pdf" href="assets/pdf/portfolio.pdf" download="박제찬_서비스기획_포트폴리오.pdf">포트폴리오 PDF 내려받기</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<section class="hero" id="top">
+  <div class="hero-fx" aria-hidden="true">
+    <span class="hero-glow"></span>
+    <span class="hero-rays"></span>
+    <span class="hero-grain"></span>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">Public · Mobility Service Planning</p>
+      <h1 class="hero-name reveal">박제찬</h1>
+      <p class="hero-role reveal"><span>공공 · 모빌리티 서비스기획</span><span>7년 5개월</span><span>소울인포테크 / 스프링웍스</span></p>
+      <p class="hero-lead reveal">복잡한 제도와 방대한 행정 데이터를,<br class="br-pc">시민과 실무자가 바로 쓸 수 있는 화면으로 정리해 왔습니다.</p>
+
+      <ul class="stats reveal" id="stats">
+        <li>
+          <span class="sv"><b data-count="7">0</b><i>년</i><b data-count="5">0</b><i>개월</i></span>
+          <span class="sl">총 경력</span>
+        </li>
+        <li>
+          <span class="sv"><b data-count="700">0</b><i>만+</i></span>
+          <span class="sl">누적 가입자 · K-패스</span>
+        </li>
+        <li>
+          <span class="sv"><b data-count="27">0</b><i>개</i></span>
+          <span class="sl">연계 카드사</span>
+        </li>
+        <li>
+          <span class="sv"><b data-count="229">0</b><i>개</i></span>
+          <span class="sl">연계 지자체</span>
+        </li>
+      </ul>
+
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary" href="#work">핵심 프로젝트 보기 <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="assets/pdf/portfolio.pdf" download="박제찬_서비스기획_포트폴리오.pdf">
+          포트폴리오 PDF <span class="btn-sub">PDF · 15쪽</span>
+        </a>
+      </div>
+
+      <p class="hero-contacts reveal">
+        <a href="mailto:qkrwpcks3@gmail.com">qkrwpcks3@gmail.com</a>
+        <span class="sep">/</span>
+        <a href="tel:+821024017616">010-2401-7616</a>
+      </p>
+    </div>
+
+    <div class="hero-visual reveal">
+      <figure class="portrait">
+        <img id="portraitImg" src="assets/hero.jpg" width="1100" height="1375" alt="도쿄 해리포터 스튜디오 도서관에서 책장에 손을 뻗는 박제찬">
+        <span class="portrait-ring" aria-hidden="true"></span>
+      </figure>
+      <div class="fcard fcard-award">
+        <span class="fcard-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-2.6L17 21l-1.5-8.5"/></svg>
+        </span>
+        <span class="fcard-k">2026.03 · 대외 인정</span>
+        <span class="fcard-t">대도시권광역교통위원회 위원장 표창</span>
+        <span class="fcard-s">K-패스 · 모두의카드 구축과 운영 기여</span>
+      </div>
+      <div class="fcard fcard-num">
+        <span class="fcard-v">100<i>건+</i></span>
+        <span class="fcard-s">누적 프로젝트</span>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-hint" href="#about" aria-label="다음 섹션으로"><span class="sh-line" aria-hidden="true"></span>SCROLL</a>
+</section>
+
+<!-- ══════════════════════════ ABOUT ══════════════════════════ -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">01</span>About</p>
+      <h2>일하는 방식</h2>
+      <p class="lede">요구사항을 정리해 구조를 세우고, 문서로 합을 맞추고, 오픈 이후 운영까지 맡아 왔습니다. 기획이 끝나는 지점을 <b>「개발이 다시 묻지 않는 문서」</b>로 잡습니다.</p>
+    </header>
+
+    <div class="about-grid">
+      <article class="card about-card reveal">
+        <span class="about-n" aria-hidden="true">01</span>
+        <span class="about-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </span>
+        <h3>서비스 구조 설계와 화면 정의</h3>
+        <p>1~3뎁스 메뉴 구조(IA)를 세우고, 화면설계서에 화면 코드·권한·예외 처리 기준을 함께 적습니다. 개발자와 디자이너가 같은 문서를 보고 움직일 수 있게 만드는 것이 기준입니다.</p>
+        <ul class="tags"><li>IA 메뉴구조도</li><li>화면설계서</li><li>권한·예외 처리 기준</li></ul>
+      </article>
+
+      <article class="card about-card reveal">
+        <span class="about-n" aria-hidden="true">02</span>
+        <span class="about-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+        </span>
+        <h3>정책과 데이터를 화면으로 옮기기</h3>
+        <p>환급 기준, 시설 점검 대장, 버스 승하차 데이터처럼 숫자와 규정이 많은 업무를 담당자가 바로 처리할 수 있는 조회·입력·통계 화면으로 풀어냅니다.</p>
+        <ul class="tags"><li>환급 기준</li><li>점검 대장</li><li>승하차 데이터</li><li>통계 화면</li></ul>
+      </article>
+
+      <article class="card about-card reveal">
+        <span class="about-n" aria-hidden="true">03</span>
+        <span class="about-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/></svg>
+        </span>
+        <h3>유관기관과 협업 파트 조율</h3>
+        <p>중앙부처·지자체·공단·카드사와 일정과 기준을 맞추고, 디자인·퍼블리싱·개발 사이 이견을 정리해 오픈과 앱 마켓 심사를 마무리합니다.</p>
+        <ul class="tags"><li>중앙부처·지자체</li><li>공단·카드사</li><li>디자인·퍼블리싱·개발</li></ul>
+      </article>
+    </div>
+
+    <div class="about-lower">
+      <div class="card about-tools reveal">
+        <div class="mini-head"><span>Tools · 프로덕트 스킬</span><i>업무 도구 · 기준 문서</i></div>
+        <ul class="chips">
+          <li>Figma</li><li>PowerPoint</li><li>Excel</li><li>GA(Google Analytics)</li><li>Jira · Notion</li><li>웹 접근성(WA)</li><li>한글(HWP)</li>
+        </ul>
+        <div class="rule"></div>
+        <div class="mini-head"><span>주요 발주처</span></div>
+        <ul class="chips chips-dim">
+          <li>국토교통부 대도시권광역교통위원회</li><li>한국교통안전공단</li><li>한국건설기술연구원</li><li>청주시</li><li>춘천시</li><li>인천광역시</li><li>경기도</li><li>강원도교육청</li><li>한림대학교</li>
+        </ul>
+      </div>
+
+      <blockquote class="card about-quote reveal">
+        <p class="eyebrow">기획의 끝을 이렇게 봅니다</p>
+        <p class="quote">「담당자가 문서를 다시 찾지 않고도 혼자 처리할 수 있는 상태」<br>화면설계서와 기준서를 그 기준으로 씁니다.</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WORK ══════════════════════════ -->
+<section class="sec sec-line" id="work">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">02</span>Selected Work</p>
+      <h2>핵심 사업 네 가지</h2>
+      <p class="lede">규모가 큰 사업부터, 구조를 잡은 사업 순서로 배치했습니다. 카드를 열면 상황 → 과제 → 한 일 → 결과와 화면 자료를 볼 수 있습니다.</p>
+    </header>
+
+    <div class="proj-grid">
+
+      <!-- 01 K-PASS -->
+      <article class="card pcard reveal" data-acc="kpass" tabindex="0" role="button" aria-haspopup="dialog"
+               aria-label="프로젝트 01 알뜰교통카드 → K-패스 → 모두의카드 자세히 보기">
+        <div class="pcard-top">
+          <span class="pnum">01</span>
+          <span class="pperiod">2022.11 – 2026.11</span>
+        </div>
+        <h3>알뜰교통카드 → K-패스 → 모두의카드</h3>
+        <p class="pclient">국토교통부 대도시권광역교통위원회 · 한국교통안전공단</p>
+        <p class="psum">하나의 대국민 교통비 환급 사업을 4년에 걸쳐 세 번 다시 설계했습니다. 2024년 K-패스 전국 개편에서 위치정보 수집과 출발·도착 버튼을 없애고, 2026년 모두의카드 통합에서는 정률형·정액형 세 방식 중 가장 큰 금액을 고르는 정산 구조와 앱 마켓 재심사까지 맡았습니다.</p>
+        <ul class="tags"><li>위치정보·버튼 제거</li><li>3방식 최고액 자동 채택</li><li>카드사·지자체 기준서 통일</li></ul>
+        <div class="pcard-foot">
+          <ul class="pmetrics">
+            <li><b>700<i>만+</i></b><span>누적 가입자</span></li>
+            <li><b>27 · 229</b><span>카드사 · 지자체</span></li>
+          </ul>
+          <span class="popen">자세히 보기 <i aria-hidden="true">→</i></span>
+        </div>
+
+        <template class="pmodal">
+          <div class="m-head">
+            <p class="eyebrow"><span class="num">01</span>Project · 2022.11 – 2026.11</p>
+            <h2>알뜰교통카드 → K-패스 → 모두의카드</h2>
+            <p class="m-client">국토교통부 대도시권광역교통위원회 · 한국교통안전공단</p>
+            <ul class="m-metrics">
+              <li><b>700<i>만+</i></b><span>누적 가입자</span></li>
+              <li><b>27<i>개</i></b><span>연계 카드사</span></li>
+              <li><b>229<i>개</i></b><span>연계 지자체</span></li>
+              <li><b>2026.03</b><span>대광위 위원장 표창</span></li>
+            </ul>
+          </div>
+          <div class="m-body">
+            <div class="m-story">
+              <div class="story">
+                <span class="sn">01</span>
+                <div><h3>상황</h3><h4>같은 사업인데, 내가 받을 금액을 알 수 없었습니다</h4>
+                <p>알뜰교통카드는 출발·도착 버튼을 눌러야 적립이 됐습니다. 2024년 5월 K-패스로 전면 개편되며 이동거리와 무관한 정률 환급으로 바뀌었고, 2026년 1월 모두의카드로 통합되면서 정액형(일반형·플러스형)까지 더해졌습니다. 시민 입장에서 가장 불분명한 것은 「내가 이번 달에 얼마를 받는지」였습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">02</span>
+                <div><h3>과제</h3><h4>전환 중인 서비스에서, 계산 없이 내 환급액을 알 수 있게</h4>
+                <p>기존 가입자의 카드·이용 이력을 끊지 않고 새 기준으로 옮기면서, 시민이 계산기를 두드리지 않아도 결과를 볼 수 있게 하는 것이 과제였습니다. 동시에 카드사·지자체 담당자가 같은 기준으로 정산할 수 있는 문서가 필요했습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">03</span>
+                <div><h3>한 일</h3><h4>세 가지 환급 방식 중 가장 큰 금액만 남기기로</h4>
+                <ul class="bullets">
+                  <li>출발·도착 버튼과 위치정보 수집을 없애고, 카드 승인 데이터만으로 통행을 인식하도록 가입·카드 등록 흐름 재설계</li>
+                  <li>기본형(정률)·일반형·플러스형(정액) 세 방식을 동시에 계산해 가장 큰 금액을 자동 채택, 화면에는 확정 금액과 근거만 노출</li>
+                  <li>청년·어르신·다자녀·저소득 혜택 그룹별 환급률표와 지자체 추가 환급률표를 기준표로 관리</li>
+                  <li>카드사·지자체 정산 담당자용 기준서와 요청 양식을 배포해 협의 창구를 하나로 통일</li>
+                  <li>모두의카드 전환(2026.01)과 브랜드 리뉴얼(2026.08)에서 스토어 재심사 대응과 정책 문구 정리 주도</li>
+                </ul></div>
+              </div>
+              <div class="story is-result">
+                <span class="sn">04</span>
+                <div><h3>결과</h3><h4>전국 단위 운영과 대외 인정</h4>
+                <ul class="bullets">
+                  <li>누적 가입자 700만 명 이상, 27개 카드사·229개 지자체 연계로 전국 서비스 운영</li>
+                  <li>2026.03 대도시권광역교통위원회 위원장 표창 수상</li>
+                  <li>정산 문의가 담당자 재량이 아니라 기준서와 양식에 따라 처리되도록 정리</li>
+                </ul></div>
+              </div>
+            </div>
+            <aside class="m-side">
+              <h5>3단계 확장</h5>
+              <ol class="rail">
+                <li><span>2022.11 – 2024.04</span><b>알뜰교통카드</b><i>출발·도착 버튼을 눌러 마일리지 적립</i></li>
+                <li><span>2024.05 전국 개편</span><b>K-패스</b><i>이동거리와 무관한 정률 환급 · 승인 데이터로 자동 인식</i></li>
+                <li><span>2026.01 통합 · 2026.08 리뉴얼</span><b>모두의카드</b><i>정률·정액 3방식 중 최고액 자동 채택 · 마켓 재심사 대응</i></li>
+              </ol>
+              <div class="m-side-box">
+                <h5>시도별 가입자</h5>
+                <p class="m-side-sub">2026.04 · 상위 10개 시도 · 단위 명</p>
+                <div class="bars" id="bars"><!-- JS로 그림 --></div>
+              </div>
+              <p class="m-note">자료 · 업무 산출물 「K-패스 가입자 현황 시도별 소계」</p>
+            </aside>
+          </div>
+          <div class="m-gal">
+            <figure class="gal-item">
+              <img src="assets/projects/kpass-visual.jpg" width="1200" height="1697" alt="2026 The 경기패스 안내물 — 모두의카드 일반형·플러스형, K-패스 기본형 비교">
+              <figcaption><b>그림 1.</b> 모두의카드 환급 방식 안내물 — 일반형(월 62,000원 초과분 100%), 플러스형(월 100,000원 초과분 100%), 기본형(이용금액 20~53%)</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/kpass-refund.jpg" width="1400" height="272" alt="환급 방식 세 가지와 정액권 금액이 적힌 안내문구 확대">
+              <figcaption><b>그림 2.</b> 같은 안내물의 환급 조건 확대 — 정액권 금액과 「3,000원 미만/이상」 기준이 함께 적혀 있습니다.</figcaption>
+            </figure>
+          </div>
+          <p class="m-note m-note-wide">화면 기준 · 모두의카드 환급 기준 / 화면설계서 v1.44(2026.10) · 이용안내 SB v0.36(2026.09)</p>
+        </template>
+      </article>
+
+      <!-- 02 NPMS -->
+      <article class="card pcard reveal" data-acc="npms" tabindex="0" role="button" aria-haspopup="dialog"
+               aria-label="프로젝트 02 비점오염저감시설 관리시스템 자세히 보기">
+        <div class="pcard-top">
+          <span class="pnum">02</span>
+          <span class="pperiod">2025.08 – 2026.03</span>
+        </div>
+        <h3>비점오염저감시설 관리시스템 <span class="en">NPMS</span></h3>
+        <p class="pclient">한국건설기술연구원 도로관리통합센터</p>
+        <p class="psum">수기와 엑셀로 나뉘어 있던 전국 국도 비점오염저감시설의 현황·점검 이력·사진을 한 시스템으로 모았습니다. 관리청–국토관리사무소–업체로 이어지는 권한 구조와 현장 점검 흐름을 화면으로 옮겼습니다.</p>
+        <ul class="tags"><li>지도 기반 시설물관리</li><li>현장 점검 모바일</li><li>3단 권한 구조</li></ul>
+        <div class="pcard-foot">
+          <ul class="pmetrics">
+            <li><b>79<i>쪽</i></b><span>화면설계서</span></li>
+            <li><b>4 · 3</b><span>업무 영역 · 권한</span></li>
+          </ul>
+          <span class="popen">자세히 보기 <i aria-hidden="true">→</i></span>
+        </div>
+
+        <template class="pmodal">
+          <div class="m-head">
+            <p class="eyebrow"><span class="num">02</span>Project · 2025.08 – 2026.03</p>
+            <h2>비점오염저감시설 관리시스템 <span class="en">NPMS</span></h2>
+            <p class="m-client">한국건설기술연구원 도로관리통합센터</p>
+            <ul class="m-metrics">
+              <li><b>79<i>쪽</i></b><span>화면설계서</span></li>
+              <li><b>4<i>개</i></b><span>업무 영역</span></li>
+              <li><b>3<i>단</i></b><span>권한 구조</span></li>
+              <li><b>2026.03</b><span>준공</span></li>
+            </ul>
+          </div>
+          <div class="m-body">
+            <div class="m-story">
+              <div class="story">
+                <span class="sn">01</span>
+                <div><h3>상황</h3><h4>대장은 엑셀, 점검은 종이, 사진은 개인 폴더</h4>
+                <p>비점오염저감시설은 빗물에 섞여 도로로 흘러든 오염물질을 가라앉히고 걸러내는 시설입니다. 전국 국도에 흩어져 있고, 관리 주체가 관리청·국토관리사무소·점검 업체로 나뉘어 있습니다. 시설 위치와 제원은 기관별 엑셀에, 점검 결과는 종이 체크리스트에, 증빙 사진은 담당자 PC에 흩어져 있었습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">02</span>
+                <div><h3>과제</h3><h4>권한이 다른 세 주체가 같은 대장을 쓰게 만들기</h4>
+                <p>관리청은 전체 현황을, 국토관리사무소는 관할 구간을, 점검 업체는 배정된 시설만 보게 해야 했습니다. 권한을 나누면서도 입력·검토·확정의 업무 순서가 끊기지 않게 하는 것이 핵심이었습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">03</span>
+                <div><h3>한 일</h3><h4>시설 대장과 점검 기록을 한 흐름으로</h4>
+                <ul class="bullets">
+                  <li>지도 위에 시설 위치를 표시하고, 관리청–국토관리사무소–국도 순으로 좁혀 들어가는 시설물관리 화면 설계</li>
+                  <li>현장 점검용 체크리스트(문항·조치 내용·증빙 사진 12매 고정)와 등록·검토 흐름 설계</li>
+                  <li>관리자·운영자·업체 3단 권한 구조와 화면별 접근 권한 정의표 작성</li>
+                  <li>법정 서식 출력, 엑셀 일괄 등록·다운로드, 통계·대장 관리 화면 정리</li>
+                  <li>현장에서 쓰는 모바일 화면(목록·등록·촬영 이미지 위치 수정) 별도 설계</li>
+                </ul></div>
+              </div>
+              <div class="story is-result">
+                <span class="sn">04</span>
+                <div><h3>결과</h3><h4>흩어진 대장을 한 화면으로</h4>
+                <ul class="bullets">
+                  <li>화면설계서 79쪽 · 시설물관리 / 유지관리 / 대장관리 / 통계 4개 영역으로 준공(2026.03)</li>
+                  <li>관리 주체별로 나뉘어 있던 대장이 한 시스템에서 조회·갱신되도록 정리</li>
+                  <li>점검 결과와 증빙 사진이 시설 단위로 쌓여, 다음 점검의 이력으로 이어지는 구조 확보</li>
+                </ul></div>
+              </div>
+            </div>
+            <aside class="m-side">
+              <h5>업무 흐름</h5>
+              <ol class="flow">
+                <li><b>시설 등록</b><i>위치·제원·사진 등록과 엑셀 일괄 업로드</i></li>
+                <li><b>현장 점검</b><i>체크리스트 작성, 증빙 사진 촬영·첨부</i></li>
+                <li><b>검토·확정</b><i>사무소 검토 → 관리청 확정</i></li>
+                <li><b>대장·통계</b><i>법정 서식 출력, 이력 조회, 통계</i></li>
+              </ol>
+              <div class="m-side-box">
+                <h5>권한 3단</h5>
+                <ul class="roles">
+                  <li><b>관리자</b><span>본부 · 전체 관리청</span><i>전체 시설 등록·수정, 통계, 권한 관리</i></li>
+                  <li><b>운영자</b><span>관리청 · 국토관리사무소</span><i>관할 구간 조회·점검 검토·확정</i></li>
+                  <li><b>점검 업체</b><span>배정된 시설</span><i>배정 시설 조회, 체크리스트·사진 등록</i></li>
+                </ul>
+              </div>
+              <p class="m-note">시스템 메뉴 · 시설물관리 / 유지관리 / 대장관리 / 통계 / 관리자관리 / Dash Board</p>
+            </aside>
+          </div>
+          <div class="m-gal">
+            <figure class="gal-item">
+              <img src="assets/projects/npms-screen.jpg" width="1500" height="1098" alt="NPMS 시설물관리 화면 — 국토소별 시설 위치와 목록">
+              <figcaption><b>그림 1.</b> 시설물관리 — 국토소별 시설 위치와 목록 (구현 화면)</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/npms-mobile.jpg" width="1400" height="1025" alt="화면설계서 발췌 — 현장 점검용 모바일 등록 화면">
+              <figcaption><b>그림 2.</b> 화면설계서 발췌 — 현장 점검용 모바일 등록</figcaption>
+            </figure>
+          </div>
+          <p class="m-note m-note-wide">화면설계서·스토리보드 원문은 발주처에 납품한 문서로, 상세 명세는 제외하고 화면 구성만 사용했습니다.</p>
+        </template>
+      </article>
+
+      <!-- 03 CHEONGJU -->
+      <article class="card pcard reveal" data-acc="cj" tabindex="0" role="button" aria-haspopup="dialog"
+               aria-label="프로젝트 03 청주시 대중교통분석시스템 자세히 보기">
+        <div class="pcard-top">
+          <span class="pnum">03</span>
+          <span class="pperiod">2022.12 – 2023</span>
+        </div>
+        <h3>청주시 대중교통분석시스템</h3>
+        <p class="pclient">청주시</p>
+        <p class="psum">버스 노선 개편 근거를 만들기 위해 담당자가 카드 승하차 데이터를 직접 뽑아 쓰던 일을, 조건 검색과 지도·차트로 바로 확인할 수 있는 시스템으로 바꿨습니다.</p>
+        <ul class="tags"><li>노선·정류장·지역·카드 4축</li><li>지도·표·차트 동시 조회</li><li>공통 컴포넌트 선정의</li></ul>
+        <div class="pcard-foot">
+          <ul class="pmetrics">
+            <li><b>56<i>쪽</i></b><span>화면설계서</span></li>
+            <li><b>4<i>개</i></b><span>조회 축</span></li>
+          </ul>
+          <span class="popen">자세히 보기 <i aria-hidden="true">→</i></span>
+        </div>
+
+        <template class="pmodal">
+          <div class="m-head">
+            <p class="eyebrow"><span class="num">03</span>Project · 2022.12 – 2023</p>
+            <h2>청주시 대중교통분석시스템</h2>
+            <p class="m-client">청주시</p>
+            <ul class="m-metrics">
+              <li><b>56<i>쪽</i></b><span>화면설계서</span></li>
+              <li><b>4<i>개</i></b><span>조회 축</span></li>
+              <li><b>3<i>종</i></b><span>지도·표·차트</span></li>
+              <li><b>4<i>단계</i></b><span>조회 흐름</span></li>
+            </ul>
+          </div>
+          <div class="m-body">
+            <div class="m-story">
+              <div class="story">
+                <span class="sn">01</span>
+                <div><h3>상황</h3><h4>개편 근거를 만들려면 매번 데이터를 다시 가공해야</h4>
+                <p>노선별 이용량, 시간대별 승하차, 환승 현황이 각각 다른 파일로 관리됐습니다. 회의 때마다 같은 가공을 반복했고, 숫자의 기준 시점이 달라 담당자끼리 같은 이야기를 하기 어려웠습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">02</span>
+                <div><h3>과제</h3><h4>담당자가 직접 조건을 바꿔가며 확인하는 화면</h4>
+                <p>조회 축을 노선·정류장·지역·카드데이터 네 가지로 나누고, 같은 데이터를 지도와 표, 차트로 함께 보여주는 것이 목표였습니다. 추출은 엑셀로, 확인은 화면에서 끝나게 하는 것도 조건이었습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">03</span>
+                <div><h3>한 일</h3><h4>조회 축을 나누고, 공통 규칙을 먼저 정하기</h4>
+                <ul class="bullets">
+                  <li>노선·정류장·지역·카드데이터 4개 축으로 조회 구조를 나누고, 각 축의 검색 조건과 결과 항목 정의</li>
+                  <li>지도 기반 정류장 조회(주변 정류장·노선 중첩)와 시간대별 승하차·환승·혼잡도 차트 화면 설계</li>
+                  <li>조회 결과 엑셀 추출, 조건 초기화, 정렬·페이징 등 실무에서 반복되는 동작을 공통 규칙으로 정리</li>
+                  <li>공통 컴포넌트(검색·표·차트·알림)와 화면 코드 체계를 먼저 정의해 화면 간 생김새를 맞춤</li>
+                </ul></div>
+              </div>
+              <div class="story is-result">
+                <span class="sn">04</span>
+                <div><h3>결과</h3><h4>가공 없이 확인하는 조회 체계</h4>
+                <ul class="bullets">
+                  <li>화면설계서 56쪽 · 조회 축 4개 · 공통 컴포넌트 정의 후 전체 화면 적용</li>
+                  <li>노선 개편 검토에 필요한 이용 현황을 담당자가 화면에서 바로 확인할 수 있게 정리</li>
+                  <li>지도·표·차트를 같은 조건으로 묶어, 회의 자료의 기준 시점이 하나로 맞춰짐</li>
+                </ul></div>
+              </div>
+            </div>
+            <aside class="m-side">
+              <h5>조회 축 네 가지</h5>
+              <ul class="axes">
+                <li><b>노선</b><i>노선별 이용량, 정류장별 승하차, 시간대 분포</i></li>
+                <li><b>정류장</b><i>주변 정류장·노선 중첩, 혼잡도와 대기 시간</i></li>
+                <li><b>지역</b><i>행정동·권역 단위 이용 분포와 순위</i></li>
+                <li><b>카드데이터</b><i>연령·요일·시간대별 이용 패턴</i></li>
+              </ul>
+              <div class="m-side-box">
+                <h5>조회 흐름</h5>
+                <ol class="flow flow-h">
+                  <li><b>1</b><i>조건 선택</i></li>
+                  <li><b>2</b><i>지도·표 조회</i></li>
+                  <li><b>3</b><i>차트 확인</i></li>
+                  <li><b>4</b><i>엑셀 추출</i></li>
+                </ol>
+                <ul class="chips chips-sm"><li>검색</li><li>표</li><li>차트</li><li>알림</li><li>조건 초기화</li><li>정렬·페이징</li><li>엑셀 추출</li></ul>
+              </div>
+              <p class="m-note">공통 컴포넌트와 화면 코드 체계를 먼저 정의해 화면 간 생김새를 맞췄습니다.</p>
+            </aside>
+          </div>
+          <div class="m-gal">
+            <figure class="gal-item">
+              <img src="assets/projects/cheongju-map.jpg" width="1500" height="1098" alt="청주시 대중교통분석시스템 정류장 조회 화면 — 지도에서 정류장 선택">
+              <figcaption><b>그림 1.</b> 정류장 조회 — 지도에서 정류장을 고르고 이용 데이터를 확인</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/cheongju-charts.jpg" width="1400" height="1025" alt="시간대별 승하차·환승 차트 화면">
+              <figcaption><b>그림 2.</b> 시간대별 승하차·환승 차트 — 모든 차트에 기준 시점과 단위를 화면 안에 적었습니다.</figcaption>
+            </figure>
+          </div>
+          <p class="m-note m-note-wide">화면 기준 · 청주시 대중교통분석시스템 화면설계서 발췌</p>
+        </template>
+      </article>
+
+      <!-- 04 CHUNCHEON -->
+      <article class="card pcard reveal" data-acc="cc" tabindex="0" role="button" aria-haspopup="dialog"
+               aria-label="프로젝트 04 춘천시청 대표홈페이지 개편 자세히 보기">
+        <div class="pcard-top">
+          <span class="pnum">04</span>
+          <span class="pperiod">2021 – 2022</span>
+        </div>
+        <h3>춘천시청 대표홈페이지 개편</h3>
+        <p class="pclient">춘천시청 · 주식회사 스프링웍스</p>
+        <p class="psum">부서 단위로 쌓여 복잡해진 행정 메뉴를 시민이 찾는 기준으로 다시 세웠습니다. 경제·복지·문화 포털을 분리하고 반응형과 웹 접근성 기준을 함께 맞췄습니다.</p>
+        <ul class="tags"><li>As-Is / To-Be 사이트맵</li><li>분야별 포털 5종</li><li>반응형 · 웹 접근성</li></ul>
+        <div class="pcard-foot">
+          <ul class="pmetrics">
+            <li><b>5<i>종</i></b><span>분야별 포털</span></li>
+            <li><b>2<i>회</i></b><span>웹 접근성 인증</span></li>
+          </ul>
+          <span class="popen">자세히 보기 <i aria-hidden="true">→</i></span>
+        </div>
+
+        <template class="pmodal">
+          <div class="m-head">
+            <p class="eyebrow"><span class="num">04</span>Project · 2021 – 2022</p>
+            <h2>춘천시청 대표홈페이지 개편</h2>
+            <p class="m-client">춘천시청 · 주식회사 스프링웍스</p>
+            <ul class="m-metrics">
+              <li><b>5<i>종</i></b><span>분야별 포털</span></li>
+              <li><b>1–3<i>뎁스</i></b><span>메뉴 깊이</span></li>
+              <li><b>2<i>회</i></b><span>웹 접근성 인증</span></li>
+              <li><b>208·114·99<i>쪽</i></b><span>완료보고서·매뉴얼</span></li>
+            </ul>
+          </div>
+          <div class="m-body">
+            <div class="m-story">
+              <div class="story">
+                <span class="sn">01</span>
+                <div><h3>상황</h3><h4>부서 기준으로 쌓인 메뉴, 시민 기준이 아닌 정보 구조</h4>
+                <p>수년간 부서 단위로 메뉴가 추가되면서 같은 정보가 여러 곳에 흩어졌고, 메뉴 깊이도 화면마다 달랐습니다. 고령 이용자와 장애인 이용자도 함께 고려해야 하는 공공 대표 홈페이지였습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">02</span>
+                <div><h3>과제</h3><h4>시민이 찾는 순서로 메뉴를 다시 세우기</h4>
+                <p>생활정보·행정정보·시민참여·춘천소개를 기본 축으로 두고, 분야별 포털(경제·복지·문화)을 분리해 같은 정보를 두 번 찾지 않게 하는 구조를 목표로 했습니다.</p></div>
+              </div>
+              <div class="story">
+                <span class="sn">03</span>
+                <div><h3>한 일</h3><h4>사이트맵을 전수 조사하고 다시 짜기</h4>
+                <ul class="bullets">
+                  <li>기존 사이트맵 전수 조사 후 As-Is / To-Be 사이트맵으로 재편 (분야별 포털 5종 구조)</li>
+                  <li>메인 화면 구성(오늘의 뉴스·날씨·미세먼지·최근 이용 서비스)과 통합검색·바로가기 영역 설계</li>
+                  <li>민원·복지·생활 정보를 시민 동선 기준으로 묶고, 부서 협의를 거쳐 메뉴 이관</li>
+                  <li>반응형 화면과 웹 접근성(WA) 기준을 화면설계서 단계에서 함께 점검</li>
+                </ul></div>
+              </div>
+              <div class="story is-result">
+                <span class="sn">04</span>
+                <div><h3>결과</h3><h4>분야별 포털 구조가 기본 골격으로</h4>
+                <ul class="bullets">
+                  <li>경제·복지·문화·교통·관광으로 나뉜 포털 구조가 현재 춘천시청 홈페이지의 기본 구조로 유지</li>
+                  <li>웹 접근성 품질인증 유지(2017·2018 인증) — 인증 기준에 맞춘 화면 설계와 검수 대응</li>
+                  <li>같은 정보를 부서가 아니라 시민 동선 기준으로 찾게 되면서, 메뉴 문의의 기준이 문서로 정리</li>
+                </ul></div>
+              </div>
+            </div>
+            <aside class="m-side">
+              <h5>As-Is → To-Be</h5>
+              <ul class="ba">
+                <li><span>부서명 기준 메뉴, 4~5뎁스 혼재</span><i>→</i><b>시민 동선 기준 1~3뎁스 정리</b></li>
+                <li><span>같은 정보가 여러 메뉴에 중복</span><i>→</i><b>분야별 포털 5종 분리</b></li>
+                <li><span>민원·복지 정보가 분산</span><i>→</i><b>통합검색·최근 이용 서비스 제공</b></li>
+                <li><span>모바일 화면 별도 운영</span><i>→</i><b>반응형 · 웹 접근성 기준 반영</b></li>
+              </ul>
+              <div class="m-side-box">
+                <h5>2021.12 납품 문서</h5>
+                <ul class="docs">
+                  <li><b>완료보고서</b><i>208쪽</i><span>사업 개요와 구축 결과</span></li>
+                  <li><b>사용자 매뉴얼</b><i>114쪽</i><span>화면별 사용 안내</span></li>
+                  <li><b>관리자 매뉴얼</b><i>99쪽</i><span>운영·권한 관리</span></li>
+                </ul>
+              </div>
+              <p class="m-note">개편 이후 운영에서도 부서별 메뉴 요청을 사이트맵 기준에 맞춰 반영하고, 웹 접근성 유지 관리를 이어 왔습니다.</p>
+            </aside>
+          </div>
+          <div class="m-gal">
+            <figure class="gal-item">
+              <img src="assets/projects/chuncheon-main-2021.jpg" width="1437" height="604" alt="춘천시청 대표홈페이지 개편 후 메인 화면 2021.12">
+              <figcaption><b>그림 1.</b> 개편 후 메인 — 경제 / 복지 / 문화·레저 / 행정 4개 대분류와 분야별 포털 진입 탭 (사용자 매뉴얼 p.4)</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/chuncheon-economy-2021.jpg" width="1437" height="590" alt="춘천시청 경제 포털 화면">
+              <figcaption><b>그림 2.</b> 경제 포털 — 일자리·물가·소상공인·기업지원 서비스 묶음</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/chuncheon-welfare-2021.jpg" width="1367" height="651" alt="춘천시청 복지 포털 화면">
+              <figcaption><b>그림 3.</b> 복지 포털 — 생애주기·대상자별 복지 서비스 찾기</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/chuncheon-culture-2021.jpg" width="1408" height="608" alt="춘천시청 문화·레저 포털 화면 2021.12">
+              <figcaption><b>그림 4.</b> 문화·레저 포털 (2021.12 사용자 매뉴얼)</figcaption>
+            </figure>
+            <figure class="gal-item">
+              <img src="assets/projects/chuncheon-live-2026.jpg" width="1500" height="457" alt="춘천시청 대표홈페이지 현재 운영 화면 2026.12">
+              <figcaption><b>그림 5.</b> 현재 운영 화면(2026.12) — 경제·복지·문화·레저·교통·관광 포털 메뉴가 그대로 유지되고 있습니다.</figcaption>
+            </figure>
+          </div>
+          <p class="m-note m-note-wide">위 화면은 2021.12 납품한 완료보고서·사용자 매뉴얼에 실린 캡처입니다. 캡처 안의 문구와 이미지는 당시 운영 내용입니다.</p>
+        </template>
+      </article>
+
+    </div>
+
+    <p class="work-foot reveal">이 네 건 외에 수행한 프로젝트 20건은 아래 <a href="#career">경력 · 아카이브</a>에 정리했습니다. 스프링웍스 재직 기간에만 KOSA 등재 기준 70건 이상, 두 회사를 합쳐 누적 100건 이상입니다.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════ SIMULATOR ══════════════════════════ -->
+<section class="sec sec-line sim" id="sim">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">03</span>Refund Structure</p>
+      <h2>세 방식 중 가장 큰 금액이 채택됩니다</h2>
+      <p class="lede">모두의카드는 같은 한 달 이용분을 정률형 한 가지와 정액형 두 가지로 각각 계산해, 가장 큰 금액을 자동으로 지급합니다. 그룹과 이용금액을 직접 움직여 보세요.</p>
+    </header>
+
+    <div class="sim-wrap reveal">
+      <div class="card sim-controls">
+        <div class="field">
+          <div class="field-head"><label>혜택 그룹</label><span id="rateTag">기본형 환급률 <b>20%</b></span></div>
+          <div class="pills" id="groups" role="group" aria-label="혜택 그룹 선택">
+            <button type="button" class="pill is-on" data-group="general" data-rate="20">일반</button>
+            <button type="button" class="pill" data-group="teen" data-rate="30">청소년</button>
+            <button type="button" class="pill" data-group="youth" data-rate="30">청년</button>
+            <button type="button" class="pill" data-group="two" data-rate="30">다자녀 2명</button>
+            <button type="button" class="pill" data-group="senior" data-rate="30">어르신</button>
+            <button type="button" class="pill" data-group="three" data-rate="50">다자녀 3명</button>
+            <button type="button" class="pill" data-group="low" data-rate="53.3">저소득</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-head"><label for="region">지역 등급</label><span>정액권 금액 기준</span></div>
+          <div class="select">
+            <select id="region">
+              <option value="metro" selected>수도권</option>
+              <option value="local">일반 지방권</option>
+              <option value="priority">우대지원지역</option>
+              <option value="special">특별지원지역</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-head">
+            <label for="amount">월 대중교통 이용금액</label>
+            <output class="big" for="amount"><b id="amountOut">92,800</b><i>원</i></output>
+          </div>
+          <input type="range" id="amount" min="0" max="200000" step="100" value="92800" aria-describedby="amountHelp">
+          <div class="scale"><span>0</span><span>10만</span><span>20만원</span></div>
+          <p class="help" id="amountHelp">월 15회 이상 이용해야 지급됩니다. 15회 미만이면 다음 달로 소급되고, 정산 첫 달은 예외입니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="field-head">
+            <label for="local">지자체 추가 환급금</label>
+            <output class="big" for="local"><b id="localOut">7,000</b><i>원</i></output>
+          </div>
+          <input type="range" id="local" min="0" max="30000" step="500" value="7000">
+          <div class="scale"><span>0</span><span>3만원</span></div>
+        </div>
+      </div>
+
+      <div class="sim-result">
+        <div class="methods">
+          <article class="method" data-m="basic">
+            <div class="m-top"><span class="kind kind-rate">정률형</span><span class="pick">채택</span></div>
+            <h3>기본형</h3>
+            <p class="m-desc">이용금액 × 나의 환급률 <span id="basicFormula">(92,800 × 20%)</span></p>
+            <div class="m-val"><span id="valBasic">18,560</span><i>원</i></div>
+            <div class="m-track"><span id="trackBasic"></span></div>
+          </article>
+
+          <article class="method" data-m="general">
+            <div class="m-top"><span class="kind kind-flat">정액형</span><span class="pick">채택</span></div>
+            <h3>모두의카드 일반형</h3>
+            <p class="m-desc">1통행 3,000원 미만 구간 · 월 <b id="passGeneral">62,000</b>원 초과분 100%</p>
+            <div class="m-val"><span id="valGeneral">30,800</span><i>원</i></div>
+            <div class="m-track"><span id="trackGeneral"></span></div>
+          </article>
+
+          <article class="method" data-m="plus">
+            <div class="m-top"><span class="kind kind-flat">정액형</span><span class="pick">채택</span></div>
+            <h3>모두의카드 플러스형</h3>
+            <p class="m-desc">3,000원 이상 포함 · 월 <b id="passPlus">100,000</b>원 초과분 100%</p>
+            <div class="m-val"><span id="valPlus">0</span><i>원</i></div>
+            <div class="m-track"><span id="trackPlus"></span></div>
+          </article>
+        </div>
+
+        <div class="final">
+          <div class="f-cell">
+            <span>세 방식 중 최대</span>
+            <b id="valMax">30,800<i>원</i></b>
+            <em id="maxName">일반형</em>
+          </div>
+          <span class="f-op" aria-hidden="true">＋</span>
+          <div class="f-cell">
+            <span>지자체 추가 환급금</span>
+            <b id="valLocal">7,000<i>원</i></b>
+            <em>세 방식과 분리해 합산</em>
+          </div>
+          <span class="f-op" aria-hidden="true">＝</span>
+          <div class="f-cell is-total">
+            <span>최종 예상 환급금</span>
+            <b id="valTotal">37,800<i>원</i></b>
+            <em>익월 카드사 지급</em>
+          </div>
+        </div>
+
+        <p class="sim-note" id="simNote">세 방식 중 가장 큰 금액 <b>30,800원</b>(일반형)이 자동 채택됩니다. 화면에는 확정 금액과 산정 근거 한 줄만 보여줍니다.</p>
+      </div>
+    </div>
+
+    <div class="sim-foot reveal">
+      <p><b>기본값</b>은 모두의카드 지급내역·예상환급금 계산기 예시와 같은 조건입니다. 이용금액 92,800원 · 수도권 일반 그룹 · 지자체 추가 7,000원에서 기본형 18,560원, 일반형 30,800원, 플러스형 0원이 나오고, 그중 가장 큰 30,800원에 지자체 7,000원을 더한 37,800원은 계산기 예시와 같은 금액입니다.</p>
+      <p><b>기본형 환급률</b>은 일반 20% · 청소년·청년 30% · 다자녀 2명·어르신 30% · 다자녀 3명 50% · 저소득 53.3%입니다. 정액권 금액은 <b>수도권 · 일반 지방권 · 우대지원지역 · 특별지원지역</b>과 혜택 그룹에 따라 달라지며, 위 값은 모두의카드 환급 기준표를 그대로 옮긴 것입니다. 실제 지급내역에서는 일반형이 <b>1통행 3,000원 미만 통행의 합계</b>로 계산되므로 이 계산과 차이가 날 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ CAREER ══════════════════════════ -->
+<section class="sec sec-line" id="career">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span class="num">04</span>Career</p>
+      <h2>경력 · 수상 · 자격</h2>
+      <p class="lede">총 경력 7년 5개월. 두 회사에서 대국민 서비스와 공공 웹서비스를 기획했습니다.</p>
+    </header>
+
+    <div class="card timeline reveal">
+      <div class="tl-head">
+        <span>재직 기간</span>
+        <i>2019.08 – 2026.12 · 총 7년 5개월</i>
+      </div>
+      <div class="tl">
+        <div class="tl-track"></div>
+        <div class="tl-seg tl-a"><span></span></div>
+        <div class="tl-seg tl-b"><span></span></div>
+        <div class="tl-legend">
+          <div class="tl-a2"><em>2019.08 – 2022.10</em><b>주식회사 스프링웍스</b><span>웹 · 서비스 기획 · 3년 3개월</span></div>
+          <div class="tl-b2"><em>2022.11 – 2026.12</em><b>(주)소울인포테크</b><span>과장 · 서비스 기획 · 4년 2개월</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="career-grid">
+      <div class="acc reveal" id="acc">
+        <article class="acc-item is-open">
+          <button class="acc-head" type="button" aria-expanded="true">
+            <span class="acc-dot" aria-hidden="true"></span>
+            <span class="acc-t">(주)소울인포테크</span>
+            <span class="acc-m">2022.11 – 2026.12 · 과장 · 서비스 기획</span>
+            <span class="acc-ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner">
+              <ul class="bullets">
+                <li>알뜰교통카드 → K-패스 → 모두의카드 대국민 교통 환급 플랫폼 기획, 카드사·지자체 협의와 마켓 심사 대응</li>
+                <li>비점오염저감시설 관리시스템(NPMS) — 시설물관리·유지관리·대장관리·통계 4개 영역과 권한 구조 설계</li>
+                <li>청주시 대중교통분석시스템, 충남형 알뜰교통카드, 인천 i-패스 유지관리 등 지자체 교통 사업 기획</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span class="acc-dot" aria-hidden="true"></span>
+            <span class="acc-t">주식회사 스프링웍스</span>
+            <span class="acc-m">2019.08 – 2022.10 · 웹 · 서비스 기획 · KOSA 소프트웨어기술자 경력 등재</span>
+            <span class="acc-ic" aria-hidden="true"></span>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner">
+              <ul class="bullets">
+                <li>춘천시청 대표홈페이지 개편 — IA 전면 재설계, 분야별 포털 5종 구조, 웹 접근성 기준 반영</li>
+                <li>CMS Breeze v1.0 자체 솔루션 0→1 기획 — 전자정부 표준프레임워크 레벨2, GS인증 1등급</li>
+                <li>강원도청·강원도교육청·한림대학교·춘천문화원 등 공공·교육·문화 웹서비스 70건 이상 구축·운영</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside class="career-side">
+        <div class="card award reveal">
+          <span class="award-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-2.6L17 21l-1.5-8.5"/></svg>
+          </span>
+          <div>
+            <p class="eyebrow">2026.03 · 수상</p>
+            <h3>대도시권광역교통위원회 위원장 표창</h3>
+            <p class="award-s">K-패스·모두의카드 시스템 구축과 안정적인 운영에 기여한 공로</p>
+          </div>
+        </div>
+
+        <div class="card certs reveal">
+          <h4>자격 · 인증 대응</h4>
+          <ul>
+            <li><b>01</b><div><i>국가기술자격</i><span>컴퓨터그래픽스운용기능사</span></div></li>
+            <li><b>02</b><div><i>경력 등재</i><span>KOSA 소프트웨어기술자 경력 (한국소프트웨어산업협회)</span></div></li>
+            <li><b>03</b><div><i>인증 대응</i><span>웹 접근성(WA) 품질인증 · GS인증 1등급 · 전자정부 표준프레임워크 레벨2</span></div></li>
+          </ul>
+        </div>
+
+        <div class="card outputs reveal">
+          <h4>주요 산출물</h4>
+          <ul class="chips chips-sm">
+            <li>IA 메뉴구조도</li><li>화면설계서(SB)</li><li>요구사항정의서</li><li>WBS</li><li>시험 시나리오</li><li>운영 매뉴얼</li><li>정성·정량 제안서</li><li>완료보고서</li>
+          </ul>
+        </div>
+
+        <div class="card want reveal">
+          <p class="eyebrow">지원 분야</p>
+          <p>웹·서비스기획 · 공공 SI · 제안·기획. 공공·모빌리티 도메인과 대국민 서비스 운영 경험을 살릴 수 있는 자리면 함께하고 싶습니다.</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="archive reveal">
+      <div class="arc-head">
+        <h3>그 밖의 주요 프로젝트 <em>20건</em></h3>
+        <p>핵심 사업 외에 수행한 프로젝트를 도메인별로 정리했습니다. 기간이 표시되지 않은 항목은 상시 운영·유지관리 또는 단발 과업입니다.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="프로젝트 분야">
+        <button type="button" role="tab" aria-selected="true" aria-controls="pane-0" id="tab-0" class="is-on">교통 · 모빌리티 <i>6</i></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="pane-1" id="tab-1">공공 행정 · 플랫폼 <i>6</i></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="pane-2" id="tab-2">교육 · 대학 <i>4</i></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="pane-3" id="tab-3">문화 · 행사 · 민간 <i>4</i></button>
+      </div>
+
+      <div class="pane is-on" id="pane-0" role="tabpanel" aria-labelledby="tab-0">
+        <ul class="arc-list">
+          <li><b>충남형 알뜰교통카드</b><span>충청남도</span><i>지역 특화 교통비 지원 · 대상자별 혜택 안내와 환급 조회</i></li>
+          <li><b>인천 i-패스 유지관리</b><span>인천광역시</span><i>K-패스 기반 지자체 서비스 운영 · 요구사항 반영</i></li>
+          <li><b>The 경기패스 이용현황</b><span>경기도</span><i>지자체별 이용·정산 현황 자료 체계와 양식 정리</i></li>
+          <li><b>에콰도르 쿠엔카시 KSP</b><span>국토교통부 KSP</span><i>대중교통 정책·시스템 자문</i></li>
+          <li><b>도로안전지킴이 고도화</b><span>한국건설기술연구원</span><i>현장 점검·신고 연계 기능 개선</i></li>
+          <li><b>여주시 시내버스 노선 데이터</b><span>여주시</span><i>노선 데이터 정리와 조회 기준 수립</i></li>
+        </ul>
+      </div>
+      <div class="pane" id="pane-1" role="tabpanel" aria-labelledby="tab-1">
+        <ul class="arc-list">
+          <li><b>CMS Breeze v1.0</b><span>자체 솔루션</span><i>0→1 기획 · 전자정부 표준프레임워크 레벨2 · GS인증 1등급</i></li>
+          <li><b>강원도청 다면평가시스템</b><span>강원도청</span><i>평가 항목·권한 구조 설계와 화면 정의</i></li>
+          <li><b>경기도광역이동지원시스템</b><span>경기도</span><i>교통약자 이동지원 신청·배차 화면 기획</i></li>
+          <li><b>척척 지킴이 연계·모니터링</b><span>공공 발주</span><i>연계 데이터 모니터링 기능 기획</i></li>
+          <li><b>경기도 공유PM 자전거 신고</b><span>경기도</span><i>불법주차 신고 처리 흐름 설계</i></li>
+          <li><b>춘천시 시민소통 플랫폼 봄의 대화</b><span>춘천시</span><i>정책 제안·토론·투표 참여 절차 간소화</i></li>
+        </ul>
+      </div>
+      <div class="pane" id="pane-2" role="tabpanel" aria-labelledby="tab-2">
+        <ul class="arc-list">
+          <li><b>강원진학지원센터</b><span>강원도교육청</span><i>상담 예약·입시 자료 조회 화면 설계와 운영</i></li>
+          <li><b>한림대학교 및 부속기관</b><span>한림대학교</span><i>대표 홈페이지·부속 사이트 기능 개선과 상시 운영</i></li>
+          <li><b>강원도통합교육문화관·교육도서관</b><span>강원도교육청</span><i>자료검색·희망도서 신청, 웹 접근성 품질인증 획득</i></li>
+          <li><b>강원진로교육원</b><span>강원도교육청</span><i>진로 프로그램 신청·운영 화면 기획</i></li>
+        </ul>
+      </div>
+      <div class="pane" id="pane-3" role="tabpanel" aria-labelledby="tab-3">
+        <ul class="arc-list">
+          <li><b>춘천문화원·의암류인석기념관</b><span>춘천문화원</span><i>문화행사 안내·전시 아카이브 구축과 운영</i></li>
+          <li><b>2021 경기도종합체육대회</b><span>경기도</span><i>대회 홈페이지·경기 정보 화면 구축</i></li>
+          <li><b>평창국제청소년동계대회(ICWG)</b><span>평창군</span><i>대회 홈페이지 다국어 화면 구축</i></li>
+          <li><b>평창군 대표홈페이지 재구축</b><span>평창군</span><i>문화관광 중심 메뉴 재편과 화면 설계</i></li>
+        </ul>
+      </div>
+
+      <p class="arc-foot">이 밖에도 춘천시립도서관·평생학습관, 양평군청, 연천군, 한림대 부속기관, 강원문화재단, 춘천시청 GA 컨설팅 등 유지·운영 사업을 다수 수행했습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+<section class="sec sec-line contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <p class="eyebrow reveal">05 · Contact</p>
+      <h2 class="reveal">감사합니다.</h2>
+      <p class="contact-lead reveal">프로젝트별로 더 자세한 이야기가 필요하시면 언제든 연락 주세요.<br>함께 일할 수 있는 자리라면 언제든 이야기 나누고 싶습니다.</p>
+
+      <blockquote class="quote-block reveal">
+        <p>정책이 바뀌면 화면이 바뀌고, 화면이 바뀌면 그 화면을 쓰는 사람의 일이 바뀝니다.<br><b>그 사이를 정리하는 일을 해 왔습니다.</b></p>
+      </blockquote>
+
+      <div class="contact-actions reveal">
+        <button class="btn btn-primary" type="button" id="copyMail" data-copy="qkrwpcks3@gmail.com">
+          qkrwpcks3@gmail.com <span aria-hidden="true">복사</span>
+        </button>
+        <a class="btn btn-ghost" href="assets/pdf/portfolio.pdf" download="박제찬_서비스기획_포트폴리오.pdf">
+          포트폴리오 PDF <span class="btn-sub">15쪽 · 12MB</span>
+        </a>
+      </div>
+      <p class="contact-tel reveal">010-2401-7616 · <button type="button" class="linklike" id="copyTel" data-copy="010-2401-7616">번호 복사</button></p>
+    </div>
+
+    <aside class="card who reveal">
+      <div class="who-row"><span>이름</span><b>박제찬</b></div>
+      <div class="who-row"><span>경력</span><b>7년 5개월 · 공공·모빌리티 서비스기획</b></div>
+      <div class="who-row"><span>지원 분야</span><b>웹 · 서비스기획 / 공공 SI / 제안 · 기획</b></div>
+      <div class="who-row"><span>이메일</span><b>qkrwpcks3@gmail.com</b></div>
+      <div class="who-row"><span>연락처</span><b>010-2401-7616</b></div>
+      <div class="who-row"><span>희망 근무지</span><b>안양시 동안구 · 만안구</b></div>
+      <div class="who-stats">
+        <div><b>700<i>만+</i></b><span>누적 가입자</span></div>
+        <div><b>27 · 229</b><span>카드사 · 지자체</span></div>
+        <div><b>100<i>건+</i></b><span>누적 프로젝트</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap foot">
+    <span>2026. 12 · 박제찬</span>
+    <span>Service Planning Portfolio</span>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════ MODAL ══════════════════════════ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="document">
+    <button class="modal-close" type="button" id="modalClose" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-scroll" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════ LIGHTBOX ══════════════════════════ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 확대" hidden>
+  <button class="lb-close" type="button" id="lbClose" aria-label="닫기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="이전 이미지">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <figure class="lb-fig">
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="다음 이미지">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
