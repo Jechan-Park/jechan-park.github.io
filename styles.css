@@ -787,3 +787,141 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   .bg-deco .d{transform:none!important}
   .cursor-glow{display:none}
 }
+
+/* ───────────────────────── desktop type scale (PC ≥1024px) ─────────────────────────
+   모바일(≤768px) 비율은 기존 그대로 두고, PC에서만 전체 텍스트를 한 단계 이상 키운다. */
+@media (min-width:1024px){
+  body{font-size:17px}
+  .brand-txt b{font-size:18px}
+  .brand-txt i{font-size:12.5px}
+  .nav a{font-size:15px}
+  .head-pdf{font-size:14px}
+
+  .eyebrow{font-size:13.5px}
+  .eyebrow .num{font-size:12.5px}
+  .hero-name{font-size:clamp(54px,5.5vw,110px)}
+  .hero-role{font-size:clamp(15px,1.15vw,18px)}
+  .hero-lead{font-size:clamp(17px,1.25vw,21px)}
+  .sv{font-size:clamp(25px,2.1vw,40px)}
+  .sl{font-size:clamp(12.5px,.85vw,14px)}
+  .btn{font-size:clamp(15px,1.05vw,17px)}
+  .btn-sub{font-size:max(12.5px,.8em)}
+  #copyMail span{font-size:max(12.5px,.78em)}
+  .hero-contacts{font-size:clamp(14px,1vw,16px)}
+  .fcard-award{left:auto;right:-4%;top:auto;bottom:7%}
+  .fcard-k{font-size:12.5px}
+  .fcard-t{font-size:14.5px}
+  .fcard-s{font-size:12.5px}
+  .fcard-v{font-size:29px}
+  .fcard-num .fcard-s{font-size:12.5px}
+  .scroll-hint{font-size:12.5px}
+
+  .sec-head h2{font-size:clamp(31px,2.95vw,57px)}
+  .sec-head .lede{font-size:clamp(16.5px,1.1vw,20px)}
+  .about-card h3{font-size:clamp(18.5px,1.3vw,23px)}
+  .about-card p{font-size:clamp(15px,1vw,17px)}
+  .tags li{font-size:clamp(12.5px,.82vw,13.5px)}
+  .mini-head span,.mini-head i{font-size:13px}
+  .chips li{font-size:clamp(13px,.85vw,14px)}
+  .quote{font-size:clamp(17px,1.25vw,21px)}
+
+  .pnum{font-size:17px}
+  .pperiod{font-size:13.5px}
+  .pcard h3{font-size:clamp(21px,1.6vw,29px)}
+  .pclient{font-size:clamp(13.5px,.9vw,15px)}
+  .psum{font-size:clamp(15px,1vw,17px)}
+  .pmetrics b{font-size:clamp(19px,1.4vw,25px)}
+  .pmetrics span{font-size:12.5px}
+  .popen{font-size:14px}
+  .work-foot{font-size:clamp(14px,.92vw,15.5px)}
+
+  .field-head label{font-size:14px}
+  .field-head span{font-size:13.5px}
+  .big{font-size:clamp(22px,1.6vw,28px)}
+  .pill{font-size:14px}
+  .select select{font-size:15.5px}
+  .scale{font-size:12.5px}
+  .help{font-size:13.5px}
+  .kind,.pick{font-size:12.5px}
+  .method h3{font-size:clamp(16px,1.12vw,19px)}
+  .m-desc{font-size:13.5px}
+  .m-val{font-size:clamp(26px,2.05vw,38px)}
+  .f-cell span,.f-cell em{font-size:12.5px}
+  .f-cell b{font-size:clamp(19px,1.5vw,26px)}
+  .f-cell.is-total b{font-size:clamp(24px,1.9vw,35px)}
+  .f-op{font-size:18px}
+  .sim-note{font-size:14px}
+  .sim-foot p{font-size:13.5px}
+
+  .tl-head span{font-size:13px}
+  .tl-head i{font-size:13.5px}
+  .tl-years{font-size:12.5px}
+  .tl-legend em{font-size:12.5px}
+  .tl-legend b{font-size:clamp(15px,1.02vw,18px)}
+  .tl-legend span{font-size:13px}
+  .acc-t{font-size:clamp(17px,1.18vw,21px)}
+  .acc-m{font-size:13.5px}
+  .bullets li{font-size:clamp(14.5px,.95vw,16.5px)}
+  .award .eyebrow{font-size:12.5px}
+  .award h3{font-size:clamp(16px,1.1vw,19px)}
+  .award-s{font-size:13.5px}
+  .certs h4,.outputs h4{font-size:13px}
+  .certs li>b,.certs i{font-size:12.5px}
+  .certs span{font-size:14.5px}
+  .want p:last-child{font-size:14.5px}
+
+  .arc-head h3{font-size:clamp(21px,1.6vw,28px)}
+  .arc-head p{font-size:13.5px}
+  .tabs button{font-size:14.5px}
+  .tabs button i{font-size:12.5px}
+  .arc-list b{font-size:15.5px}
+  .arc-list span{font-size:12.5px}
+  .arc-list i,.arc-foot{font-size:13.5px}
+
+  .contact-copy h2{font-size:clamp(42px,4.5vw,88px)}
+  .contact-lead{font-size:clamp(16px,1.1vw,19px)}
+  .quote-block p{font-size:clamp(15.5px,1.05vw,18px)}
+  .contact-tel,.linklike{font-size:15px}
+  .who-row span{font-size:12.5px}
+  .who-row b{font-size:clamp(14.5px,1vw,16.5px)}
+  .who-stats b{font-size:clamp(18px,1.35vw,24px)}
+  .who-stats span{font-size:12.5px}
+  .foot{font-size:12.5px}
+
+  .m-head h2{font-size:clamp(28px,2.45vw,48px)}
+  .m-client{font-size:clamp(15.5px,1.08vw,18px)}
+  .m-metrics b{font-size:clamp(22px,1.75vw,32px)}
+  .m-metrics span{font-size:14.5px}
+  .sn{font-size:13.5px}
+  .story h3{font-size:14.5px}
+  .story h4{font-size:clamp(18px,1.22vw,21.5px)}
+  .story p{font-size:clamp(17px,1.08vw,18.5px)}
+  .modal .story .bullets li{font-size:clamp(16.5px,1.02vw,18px)}
+  .modal .eyebrow{font-size:14px}
+  .modal .eyebrow .num{font-size:13px}
+  .m-side h5,.m-side-sub{font-size:14.5px}
+  .rail span{font-size:13.5px}
+  .rail b{font-size:16.5px}
+  .rail i{font-size:14.5px}
+  .flow b{font-size:15.5px}
+  .flow i{font-size:14px}
+  .flow-h b{font-size:17.5px}
+  .flow-h i{font-size:13.5px}
+  .roles b{font-size:15.5px}
+  .roles span{font-size:13px}
+  .roles i{font-size:14px}
+  .axes b{font-size:16px}
+  .axes i{font-size:13.5px}
+  .ba li{font-size:14.5px}
+  .ba i{font-size:14.5px}
+  .docs b{font-size:15px}
+  .docs i{font-size:14px}
+  .docs span{font-size:13.5px}
+  .chips-sm li{font-size:13.5px}
+  .brow{font-size:14px}
+  .brow b{font-size:13.5px}
+  .m-note{font-size:14.5px}
+  .gal-item figcaption{font-size:14.5px}
+  .lb-fig figcaption{font-size:15px}
+  .toast{font-size:14.5px}
+}
