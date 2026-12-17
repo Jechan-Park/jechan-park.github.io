@@ -218,6 +218,7 @@
     if (!tpl || !modal) return;
     lastFocus = document.activeElement;
     modalBody.innerHTML = '';
+    modalBody.scrollTop = 0;
     modalBody.appendChild(tpl.content.cloneNode(true));
     var h2 = modalBody.querySelector('.m-head h2');
     if (h2) h2.id = 'modalTitle';
@@ -233,6 +234,7 @@
     if (!modal || modal.hidden) return;
     modal.classList.remove('is-open');
     document.documentElement.style.overflow = '';
+    modalBody.scrollTop = 0;
     setTimeout(function () {
       modal.hidden = true;
       modalBody.innerHTML = '';
